@@ -2,7 +2,7 @@
 
 Professor de Lógica de Programação na **Treina Recife** e gestor de TI em Recife-PE. Uno gestão, tecnologia e ensino para transformar processos manuais em soluções automatizadas, e explico tudo de um jeito que qualquer pessoa entende.
 
-- 🎓 Ensino Lógica de Programação (Python e Java), SQL e Informática Básica para adultos
+- 🎓 Ensino Lógica de Programação (Python e Java), SQL e Informática Essencial
 - 🤖 Foco atual: IA aplicada a processos, com Python e modelos de linguagem
 - 📊 Automação de dados com Excel/VBA e bancos SQL
 - 📚 Autor de dois e-books: *Lógica de Programação* e *Programação Orientada a Objetos com Java*
