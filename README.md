@@ -11,7 +11,7 @@ Professor de Lógica de Programação na **Treina Recife** e gestor de TI em Rec
 
 | Projeto | O que é |
 |---|---|
-| **[Lógica de Programação com Java](https://rodrigolyragti.github.io/logica-java/)** ([código](https://github.com/rodrigolyragti/logica-java)) | Portal do curso: slides em HTML, quiz, 236 exercícios e acompanhamento de progresso. O site é gerado por um script em Python a partir de arquivos JSON. |
+| **[Lógica de Programação com Java](https://rodrigolyragti.github.io/logica-java/)** ([código](https://github.com/rodrigolyragti/logica-java)) | Página de apoio às minhas aulas: slides em HTML, quiz, 236 exercícios e acompanhamento de progresso. O site é gerado por um script em Python a partir de arquivos JSON. |
 | **[logica-java-exemplos](https://github.com/rodrigolyragti/logica-java-exemplos)** | Código das aulas em um projeto Maven, com um pacote por aula, testes JUnit 5 e build automático no GitHub Actions. |
 
 ### 🛠️ Tecnologias
