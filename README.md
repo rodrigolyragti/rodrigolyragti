@@ -7,13 +7,22 @@ Professor de Lógica de Programação na **Treina Recife** e gestor de TI em Rec
 - 📊 Automação de dados com Excel/VBA e bancos SQL
 - 📚 Autor de dois e-books: *Lógica de Programação* e *Programação Orientada a Objetos com Java*
 
-### 📌 Projeto em destaque
+### 📌 Projetos
 
-**[Lógica de Programação com Java](https://rodrigolyragti.github.io/logica-java/)**: portal do curso com slides em HTML, código das aulas e 236 exercícios.
+| Projeto | O que é |
+|---|---|
+| **[Lógica de Programação com Java](https://rodrigolyragti.github.io/logica-java/)** ([código](https://github.com/rodrigolyragti/logica-java)) | Portal do curso: slides em HTML, quiz, 236 exercícios e acompanhamento de progresso. O site é gerado por um script em Python a partir de arquivos JSON. |
+| **[logica-java-exemplos](https://github.com/rodrigolyragti/logica-java-exemplos)** | Código das aulas em um projeto Maven, com um pacote por aula, testes JUnit 5 e build automático no GitHub Actions. |
 
 ### 🛠️ Tecnologias
 
-Java · Python · SQL · Excel/VBA · HTML, CSS e JavaScript
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Excel/VBA](https://img.shields.io/badge/Excel%2FVBA-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### 📫 Contato
 
